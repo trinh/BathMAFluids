@@ -6503,6 +6503,321 @@
         </p>
       </solution>
     </exercise>
+
+    <exercise>
+      <title>Rigid-body rotation and connection to vorticity</title>
+      <introduction>
+        <p>
+          In this question you will calculate
+          the velocity field for a rigid-body rotation
+          and show that the vorticity is twice the angular velocity
+          of this motion.
+        </p>
+        <p>
+          This result can be generalised: for any flow,
+          the vorticity is twice the local angular velocity of the fluid.
+          This gives us intuition for the physical meaning of vorticity.
+          Furthermore, it helps us understand what is happening
+          when we take the curl of a vector field:
+          the result is a measure of the local rotation of the field.
+        </p>
+        <p>
+          Consider a rigid-body rotation of a fluid
+          with rotation vector <m>\bOmega</m>
+          about an axis through the fixed point <m>\bx_0</m>,
+          that is the fluid has angular velocity
+          <m>|\bOmega|</m> and rotation axis in the direction
+          <m>\hat{\bOmega}=\bOmega/|\bOmega|</m>.
+        </p>
+      </introduction>
+      <task>
+        <statement>
+          <p>
+            Show that the velocity field at the point <m>\bx</m> is
+            <me>
+              \bu=\bOmega\times(\bx-\bx_0).
+            </me>
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Work out the direction and magnitude of the velocity at a point in
+            this rigid-body rotation
+            and show that <m>\bOmega\times(\bx-\bx_0)</m>
+            has the same magnitude and direction.
+          </p>
+        </hint>
+        <solution>
+          <p>
+            For rigid-body rotation:
+          </p>
+          <ul>
+            <li>
+              <p>
+                The direction of the velocity is perpendicular to both
+                the angular velocity vector, <m>\bOmega</m>,
+                and the displacement of the point
+                from the axis of rotation, <m>\bx-\bx_0</m>.
+              </p>
+            </li>
+            <li>
+              <p>
+                The magnitude of the velocity at a given point
+                equals the angular velocity multiplied by the
+                perpendicular distance of that point from the axis of rotation.
+              </p>
+            </li>
+          </ul>
+          <p>
+            The vector <m>\bOmega\times(\bx-\bx_0)</m>:
+          </p>
+          <ul>
+            <li>
+              <p>
+                is perpendicular to both <m>\bOmega</m> and <m>\bx-\bx_0</m>,
+                and hence in the correct direction.
+              </p>
+            </li>
+            <li>
+              <p>
+                has magnitude equal to the product of the
+                lengths of the vectors <m>|\bOmega|</m> and <m>|\bx-\bx_0|</m>
+                multiplied by the sine of the angle between them.
+                The quantity <m>|\bx-\bx_0|</m>
+                multiplied by the sine of the angle between
+                <m>\bOmega</m> and <m>\bx-\bx_0</m>
+                equals the perpendicular distance of <m>\bx</m>
+                from the axis of rotation.
+                Hence the magnitude of <m>\bOmega\times(\bx-\bx_0)</m>
+                equals the angular velocity multiplied by the
+                perpendicular distance of the point from the axis of rotation.
+              </p>
+            </li>
+          </ul>
+          <p>
+            Hence <m>\bOmega\times(\bx-\bx_0)</m>
+            has the correct direction and magnitude,
+            and therefore it equals the velocity field
+            for a rigid-body rotation with angular velocity <m>\bOmega</m>
+            about the axis through <m>\bx_0</m>.
+          </p>
+        </solution>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Show that the vorticity of this flow is
+            <me>
+              \bomega=\bnabla\times\bu=2\bOmega.
+            </me>
+            As mentioned above, this result can be generalised to any flow:
+            the vorticity vector gives twice the local angular velocity of the fluid.
+          </p>
+        </statement>
+      </task>
+      <hint>
+        <p>
+          You may use the fact that for vector-valued functions
+          <m>\bA(\bx)</m> and <m>\bB(\bx)</m>,
+          <me>
+            \bnabla\times(\bA\times\bB)
+            =\bA(\bnabla\cdot\bB)
+            -\bB(\bnabla\cdot\bA)
+            +(\bB\cdot\bnabla)\bA
+            -(\bA\cdot\bnabla)\bB.
+          </me>
+        </p>
+      </hint>
+      <solution>
+        <p>
+          Using the hint, we have
+          <me>
+            \bomega
+            =\bnabla\times\bu
+            =\bnabla\times(\bOmega\times(\bx-\bx_0))
+            =\bOmega(\bnabla\cdot(\bx-\bx_0))
+            -(\bx-\bx_0)(\bnabla\cdot\bOmega)
+            +((\bx-\bx_0)\cdot\bnabla)\bOmega
+            -(\bOmega\cdot\bnabla)(\bx-\bx_0).
+          </me>
+        </p>
+        <p>
+          The first term is <m>\bOmega(\bnabla\cdot(\bx-\bx_0))=3\bOmega</m>
+          since <m>\bnabla\cdot(\bx-\bx_0)=3</m>.
+          The second and third terms are both zero since
+          the angular velocity, <m>\bOmega</m>, is constant.
+        </p>
+        <p>
+          Writing <m>\bx=(x_1,x_2,x_3)</m>, <m>\bx_0=(x_{01},x_{02},x_{03})</m>
+          and <m>\bOmega=(\Omega_1,\Omega_2,\Omega_3)</m>,
+          the fourth term has first component
+          <m>(\bOmega\cdot\bnabla)(x_1-x_{01})=\Omega_1</m>,
+          and similarly the second and third components are
+          <m>\Omega_2</m> and <m>\Omega_3</m>, respectively.
+          Hence the fourth term equals <m>\bOmega</m>.
+        </p>
+        <p>
+          Combining the terms, we have
+          <me>
+            \bomega
+            =3\bOmega-0+0-\bOmega
+            =2\bOmega,
+          </me>
+          as required.
+        </p>
+      </solution>
+    </exercise>
+
+    <exercise>
+      <title>Hydrostatic pressure field</title>
+      <introduction>
+        <p>
+          In this exercise, you will derive the hydrostatic pressure field
+          in a fluid at rest under the influence of gravity.
+        </p>
+      </introduction>
+      <task>
+        <statement>
+          <p>
+            Show that, for a fluid at rest, that is <m>\bu=\bzero</m>,
+            the Navier<ndash/>Stokes equations reduce to
+            <me>
+              \bnabla p=\rho\bg,
+            </me>
+            where <m>\bg</m> is the acceleration due to gravity.
+          </p>
+        </statement>
+        <solution>
+          <p>
+            For a fluid at rest, the velocity is zero, <m>\bu=\bzero</m>.
+            Hence all time derivatives and convective terms
+            in the Navier<ndash/>Stokes equations are zero.
+            The viscous terms are also zero since they involve derivatives
+            of the velocity, which is zero.
+            The only remaining terms are the pressure gradient term <m>-\bnabla p</m>
+            and body force term <m>\rho\bg</m>.
+            Hence
+            <me>
+              0=-\bnabla p+\rho\bg,
+            </me>
+            which can be rearranged to give the required result.
+          </p>
+        </solution>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Show that, if we take the acceleration due to gravity to be
+            <m>\bg=-g\hat{\bz}</m>, where <m>g</m> is the gravitational acceleration
+            and <m>\hat{\bz}</m> is the unit vector in the vertical direction,
+            then the hydrostatic pressure field is
+            <me>
+              p=p_0-\rho g z,
+            </me>
+            where <m>p_0</m> is the pressure at <m>z=0</m>.
+          </p>
+        </statement>
+        <solution>
+          <p>
+            Substituting the expression for gravity
+            into the hydrostatic equation gives
+            <me>
+              \bnabla p=-\rho g\hat{\bz},
+            </me>
+            and writing this out,
+            <md>
+              <mrow> \amp \frac{\partial p}{\partial x}=0, </mrow>
+              <mrow> \amp \frac{\partial p}{\partial y}=0, </mrow>
+              <mrow> \amp \frac{\partial p}{\partial z}=-\rho g. </mrow>
+            </md>
+            Hence <m>p</m> does not depend on <m>x</m> or <m>y</m>,
+            and we can write <m>p=p(z)</m>.
+            Integrating the third equation gives
+            <me>
+              p=p_0-\rho g z,
+            </me>
+            where <m>p_0</m> is the pressure at <m>z=0</m>.
+          </p>
+        </solution>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Extend this result to the case of a fluid in a box that
+            is accelerating with constant acceleration vector
+            <m>\ba=(a_1,a_2,a_3)</m> with respect to a fixed frame of reference.
+            You may assume that the fluid is at rest with respect to the box.
+          </p>
+        </statement>
+        <hint>
+          <p>
+            The equations of motion in a frame accelerating
+            with constant acceleration <m>\ba</m>
+            are the same as those in a fixed frame,
+            except that the body force term is replaced by <m>\rho(\bg-\ba)</m>.
+          </p>
+        </hint>
+        <solution>
+          <p>
+            By the same reasoning as in the last part of the problem,
+            the Navier<ndash/>Stokes equations reduce to
+            <me>
+              0=-\bnabla p+\rho(\bg-\ba)
+              \quad\Rightarrow\quad
+              \bnabla p=\rho(\bg-\ba).
+            </me>
+            Writing this out,
+            <md>
+              <mrow> \amp \frac{\partial p}{\partial x}=-\rho a_1, </mrow>
+              <mrow> \amp \frac{\partial p}{\partial y}=-\rho a_2, </mrow>
+              <mrow> \amp \frac{\partial p}{\partial z}=-\rho (g+a_3). </mrow>
+            </md>
+            Integrating the equations one by one in turn, we get
+            <md>
+              <mrow> \amp p=-\rho a_1 x+f_1(y,z), </mrow>
+              <mrow> \amp p=-\rho a_1 x-\rho a_2 y+f_2(z), </mrow>
+              <mrow> \amp p=-\rho a_1 x-\rho a_2 y-\rho (g+a_3) z+p_0, </mrow>
+            </md>
+            where <m>p_0</m> is the pressure at the origin.
+            Writing this in vector form,
+            <me>
+              p=p_0-\rho\ba\cdot\bx-\rho g z
+              =p_0+\rho(\bg-\ba)\cdot\bx.
+            </me>
+          </p>
+        </solution>
+      </task>
+      <task>
+        <statement>
+          <p>
+            Thus we have showed that, under a constant acceleration,
+            a fluid at rest is a solution of the Navier<ndash/>Stokes equations,
+            and that the pressure field increases linearly
+            in the direction <m>\bg-\ba</m> of the effective gravity.
+            In the special case when <m>\ba=\bg</m>,
+            meaning that the box is under free fall,
+            the effective gravity is zero,
+            and the pressure is uniform throughout the fluid.
+          </p>
+          <p>
+            In the case of a fixed box,
+            the pressure field increases linearly as we go further
+            down into the fluid. Using the fact that
+            atmospheric pressure <m>p_{\text{atm}}\approx10^5\,\mbox{Pa}</m>,
+            water density <m>\rho\approx10^3\,\mbox{kg/m}^3</m>
+            and gravitational acceleration <m>g\approx10\,\mbox{m/s}^2</m>,
+            the pressure increases by one atmosphere for every
+            <m>p_{\text{atm}}/(\rho g)\approx10\,\mbox{m}</m>
+            deeper in the water.
+          </p>
+          <p>
+            Submarines are designed to withstand pressures of
+            several hundred atmospheres,
+            which corresponds to depths of several kilometres.
+          </p>
+        </statement>
+      </task>
+    </exercise>
   </exercises>
 
   <exercises>

@@ -43,6 +43,8 @@
     \newcommand{\bs}{\boldsymbol{s}}
     \newcommand{\be}{\boldsymbol{e}}
     \newcommand{\bX}{\boldsymbol{X}}
+    \newcommand{\bA}{\boldsymbol{A}}
+    \newcommand{\bB}{\boldsymbol{B}}
     \newcommand{\bn}{\boldsymbol{n}}
     \newcommand{\bt}{\boldsymbol{t}}
     \newcommand{\bu}{\boldsymbol{u}}
