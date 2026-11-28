@@ -67,14 +67,14 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.3';
+eBookConfig.runestone_version = '8.4.4';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.90336ab72cbb648f.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.1f0ec0deacd7bb16.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.f8f1b0356e390ae7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -136,6 +136,8 @@ eBookConfig.enable_chatcodes =  false;
 \newcommand{\bs}{\boldsymbol{s}}
 \newcommand{\be}{\boldsymbol{e}}
 \newcommand{\bX}{\boldsymbol{X}}
+\newcommand{\bA}{\boldsymbol{A}}
+\newcommand{\bB}{\boldsymbol{B}}
 \newcommand{\bn}{\boldsymbol{n}}
 \newcommand{\bt}{\boldsymbol{t}}
 \newcommand{\bu}{\boldsymbol{u}}
@@ -1263,6 +1265,108 @@ u_z=U(r)e^{\im\omega t}+{\mathrm{c.c.}},
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.9.16.b"><a tabindex="-1" href="#ws-viscousflows-18-4" title="Copy heading and permalink for Task 6.9.16.b" aria-label="Copy heading and permalink for Task 6.9.16.b">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 6.9.16: Solving the Navier–Stokes equations in spherical polar coordinates"><a tabindex="-1" href="#ws-viscousflows-18" title="Copy heading and permalink for Exercise 6.9.16: Solving the Navier–Stokes equations in spherical polar coordinates" aria-label="Copy heading and permalink for Exercise 6.9.16: Solving the Navier–Stokes equations in spherical polar coordinates">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ws-viscousflows-19"><h2 class="heading">
+<span class="codenumber">17<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Rigid-body rotation and connection to vorticity.</span>
+</h2>
+<div class="introduction" id="ws-viscousflows-19-2">
+<div class="para" id="ws-viscousflows-19-2-1">In this question you will calculate the velocity field for a rigid-body rotation and show that the vorticity is twice the angular velocity of this motion.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-19-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ws-viscousflows-19-2-2">This result can be generalised: for any flow, the vorticity is twice the local angular velocity of the fluid. This gives us intuition for the physical meaning of vorticity. Furthermore, it helps us understand what is happening when we take the curl of a vector field: the result is a measure of the local rotation of the field.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-19-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ws-viscousflows-19-2-3">Consider a rigid-body rotation of a fluid with rotation vector <span class="process-math">\(\bOmega\)</span> about an axis through the fixed point <span class="process-math">\(\bx_0\text{,}\)</span> that is the fluid has angular velocity <span class="process-math">\(|\bOmega|\)</span> and rotation axis in the direction <span class="process-math">\(\hat{\bOmega}=\bOmega/|\bOmega|\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-19-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ws-viscousflows-19-3"><h3 class="heading"><span class="codenumber">(a)</span></h3>
+<div class="para logical" id="ws-viscousflows-19-3-1-1">
+<div class="para">Show that the velocity field at the point <span class="process-math">\(\bx\)</span> is</div>
+<div class="displaymath process-math" id="ws-viscousflows-19-3-1-1-2">
+\begin{equation*}
+\bu=\bOmega\times(\bx-\bx_0).
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-19-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ws-viscousflows-19-3-2" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="hint solution-like knowl__content">
+<div class="para" id="ws-viscousflows-19-3-2-1">Work out the direction and magnitude of the velocity at a point in this rigid-body rotation and show that <span class="process-math">\(\bOmega\times(\bx-\bx_0)\)</span> has the same magnitude and direction.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-19-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Hint 6.9.17.a.1"><a tabindex="-1" href="#ws-viscousflows-19-3-2" title="Copy heading and permalink for Hint 6.9.17.a.1" aria-label="Copy heading and permalink for Hint 6.9.17.a.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.17.a"><a tabindex="-1" href="#ws-viscousflows-19-3" title="Copy heading and permalink for Task 6.9.17.a" aria-label="Copy heading and permalink for Task 6.9.17.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ws-viscousflows-19-4"><h3 class="heading"><span class="codenumber">(b)</span></h3>
+<div class="para logical" id="ws-viscousflows-19-4-1-1">
+<div class="para">Show that the vorticity of this flow is</div>
+<div class="displaymath process-math" id="ws-viscousflows-19-4-1-1-1">
+\begin{equation*}
+\bomega=\bnabla\times\bu=2\bOmega.
+\end{equation*}
+</div>
+<div class="para">As mentioned above, this result can be generalised to any flow: the vorticity vector gives twice the local angular velocity of the fluid.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-19-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.17.b"><a tabindex="-1" href="#ws-viscousflows-19-4" title="Copy heading and permalink for Task 6.9.17.b" aria-label="Copy heading and permalink for Task 6.9.17.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 6.9.17: Rigid-body rotation and connection to vorticity"><a tabindex="-1" href="#ws-viscousflows-19" title="Copy heading and permalink for Exercise 6.9.17: Rigid-body rotation and connection to vorticity" aria-label="Copy heading and permalink for Exercise 6.9.17: Rigid-body rotation and connection to vorticity">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ws-viscousflows-20"><h2 class="heading">
+<span class="codenumber">18<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Hydrostatic pressure field.</span>
+</h2>
+<div class="introduction" id="ws-viscousflows-20-2">
+<div class="para" id="ws-viscousflows-20-2-1">In this exercise, you will derive the hydrostatic pressure field in a fluid at rest under the influence of gravity.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-20-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="ws-viscousflows-20-3"><h3 class="heading"><span class="codenumber">(a)</span></h3>
+<div class="para logical" id="ws-viscousflows-20-3-1-1">
+<div class="para">Show that, for a fluid at rest, that is <span class="process-math">\(\bu=\bzero\text{,}\)</span> the Navier–Stokes equations reduce to</div>
+<div class="displaymath process-math" id="ws-viscousflows-20-3-1-1-3">
+\begin{equation*}
+\bnabla p=\rho\bg,
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(\bg\)</span> is the acceleration due to gravity.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-20-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.18.a"><a tabindex="-1" href="#ws-viscousflows-20-3" title="Copy heading and permalink for Task 6.9.18.a" aria-label="Copy heading and permalink for Task 6.9.18.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ws-viscousflows-20-4"><h3 class="heading"><span class="codenumber">(b)</span></h3>
+<div class="para logical" id="ws-viscousflows-20-4-1-1">
+<div class="para">Show that, if we take the acceleration due to gravity to be <span class="process-math">\(\bg=-g\hat{\bz}\text{,}\)</span> where <span class="process-math">\(g\)</span> is the gravitational acceleration and <span class="process-math">\(\hat{\bz}\)</span> is the unit vector in the vertical direction, then the hydrostatic pressure field is</div>
+<div class="displaymath process-math" id="ws-viscousflows-20-4-1-1-4">
+\begin{equation*}
+p=p_0-\rho g z,
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(p_0\)</span> is the pressure at <span class="process-math">\(z=0\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-20-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.18.b"><a tabindex="-1" href="#ws-viscousflows-20-4" title="Copy heading and permalink for Task 6.9.18.b" aria-label="Copy heading and permalink for Task 6.9.18.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ws-viscousflows-20-5"><h3 class="heading"><span class="codenumber">(c)</span></h3>
+<div class="para" id="ws-viscousflows-20-5-1-1">Extend this result to the case of a fluid in a box that is accelerating with constant acceleration vector <span class="process-math">\(\ba=(a_1,a_2,a_3)\)</span> with respect to a fixed frame of reference. You may assume that the fluid is at rest with respect to the box.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-20-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ws-viscousflows-20-5-2" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="hint solution-like knowl__content">
+<div class="para" id="ws-viscousflows-20-5-2-1">The equations of motion in a frame accelerating with constant acceleration <span class="process-math">\(\ba\)</span> are the same as those in a fixed frame, except that the body force term is replaced by <span class="process-math">\(\rho(\bg-\ba)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-20-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Hint 6.9.18.c.1"><a tabindex="-1" href="#ws-viscousflows-20-5-2" title="Copy heading and permalink for Hint 6.9.18.c.1" aria-label="Copy heading and permalink for Hint 6.9.18.c.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.18.c"><a tabindex="-1" href="#ws-viscousflows-20-5" title="Copy heading and permalink for Task 6.9.18.c" aria-label="Copy heading and permalink for Task 6.9.18.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ws-viscousflows-20-6"><h3 class="heading"><span class="codenumber">(d)</span></h3>
+<div class="para" id="ws-viscousflows-20-6-1-1">Thus we have showed that, under a constant acceleration, a fluid at rest is a solution of the Navier–Stokes equations, and that the pressure field increases linearly in the direction <span class="process-math">\(\bg-\ba\)</span> of the effective gravity. In the special case when <span class="process-math">\(\ba=\bg\text{,}\)</span> meaning that the box is under free fall, the effective gravity is zero, and the pressure is uniform throughout the fluid.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-20-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="ws-viscousflows-20-6-1-2">In the case of a fixed box, the pressure field increases linearly as we go further down into the fluid. Using the fact that atmospheric pressure <span class="process-math">\(p_{\text{atm}}\approx10^5\,\mbox{Pa}\text{,}\)</span> water density <span class="process-math">\(\rho\approx10^3\,\mbox{kg/m}^3\)</span> and gravitational acceleration <span class="process-math">\(g\approx10\,\mbox{m/s}^2\text{,}\)</span> the pressure increases by one atmosphere for every <span class="process-math">\(p_{\text{atm}}/(\rho g)\approx10\,\mbox{m}\)</span> deeper in the water.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-20-6-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="ws-viscousflows-20-6-1-3">Submarines are designed to withstand pressures of several hundred atmospheres, which corresponds to depths of several kilometres.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-20-6-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.18.d"><a tabindex="-1" href="#ws-viscousflows-20-6" title="Copy heading and permalink for Task 6.9.18.d" aria-label="Copy heading and permalink for Task 6.9.18.d">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 6.9.18: Hydrostatic pressure field"><a tabindex="-1" href="#ws-viscousflows-20" title="Copy heading and permalink for Exercise 6.9.18: Hydrostatic pressure field" aria-label="Copy heading and permalink for Exercise 6.9.18: Hydrostatic pressure field">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercises 6.9: Practice Exercises"><a tabindex="-1" href="#ws-viscousflows" title="Copy heading and permalink for Exercises 6.9: Practice Exercises" aria-label="Copy heading and permalink for Exercises 6.9: Practice Exercises">🔗</a></div>
 </section>
 </div>
