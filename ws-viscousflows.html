@@ -807,6 +807,8 @@ u=\frac{P}{2\mu}\left(h^2-y^2\right)
 </div>
 <div class="para" id="ws-viscousflows-10-2-2">In this exercise, you will find an expression for force per unit volume acting on an incompressible Newtonian fluid. You will do this by finding the force acting on a small blob of the fluid as an integral over its volume. First you will find a new expression for the stress vector at the blob’s surface, which makes the rest of the calculation easier. with normal <span class="process-math">\(\hat{\bn}\text{,}\)</span> and use this to find an expression for the force on a blob of fluid.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-10-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="para" id="ws-viscousflows-10-2-3">This expression can be used in the derivation of the Navier–Stokes equations <a href="sec-linear-momentum-cons.html#eqn-navierstokes" class="xref" data-knowl="./knowl/xref/eqn-navierstokes.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.5.1">(6.5.1)</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-10-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 </div>
 <article class="task exercise-like" id="ws-viscousflows-10-3"><h3 class="heading"><span class="codenumber">(a)</span></h3>
 <div class="para logical" id="ws-viscousflows-10-3-1-1">
@@ -888,7 +890,7 @@ u=\frac{P}{2\mu}\left(h^2-y^2\right)
 </h2>
 <div class="introduction" id="ex-general-deformation-fluid-element-2">
 <div class="para" id="ex-general-deformation-fluid-element-2-1">
-<em class="emphasis">Based on Exercise 6.7 in <a href="refs-references.html#ref-acheson" class="xref" data-knowl="./knowl/xref/ref-acheson.html" data-reveal-label="Reveal" data-close-label="Close" title="Bibliographic Entry 4">[4]</a>.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<em class="emphasis">This is a hard question based on Exercise 6.7 in <a href="refs-references.html#ref-acheson" class="xref" data-knowl="./knowl/xref/ref-acheson.html" data-reveal-label="Reveal" data-close-label="Close" title="Bibliographic Entry 4">[4]</a>.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="ex-general-deformation-fluid-element-2-2">In this exercise, you will consider the general deformation of a fluid element in an incompressible Newtonian fluid. You will show that the deformation can be expressed as a combination of three types of motion: translation, rotation and pure strain.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -929,9 +931,57 @@ e_{ij}=\frac12\left(\pd{u_i}{x_j}+\pd{u_j}{x_i}\right)
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.9.9.b"><a tabindex="-1" href="#ex-general-deformation-fluid-element-4" title="Copy heading and permalink for Task 6.9.9.b" aria-label="Copy heading and permalink for Task 6.9.9.b">🔗</a></div>
 </article>
 <article class="task exercise-like" id="ex-general-deformation-fluid-element-5"><h3 class="heading"><span class="codenumber">(c)</span></h3>
-<div class="para" id="ex-general-deformation-fluid-element-5-1-1">Explain why the three terms on the right-hand side of the expression in the previous part represent translation, rotation and pure strain, respectively.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para logical" id="ex-general-deformation-fluid-element-5-1-1">
+<div class="para">Hence show that the velocity at point <span class="process-math">\(Q\)</span> can be expressed as</div>
+<div class="displaymath process-math" id="ex-general-deformation-fluid-element-5-1-1-2">
+\begin{equation*}
+\bu_Q=\bu_P+\frac12\bomega_P\times\bs+\be_P\bs,
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(\bomega_P\)</span> is the vorticity and <span class="process-math">\(\be_P\)</span> is the rate-of-strain tensor at the point <span class="process-math">\(P\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.9.9.c"><a tabindex="-1" href="#ex-general-deformation-fluid-element-5" title="Copy heading and permalink for Task 6.9.9.c" aria-label="Copy heading and permalink for Task 6.9.9.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-general-deformation-fluid-element-6"><h3 class="heading"><span class="codenumber">(d)</span></h3>
+<div class="para logical" id="ex-general-deformation-fluid-element-6-1-1">
+<div class="para">We may rewrite the formula as follows: for any point <span class="process-math">\(\bx\)</span> in the fluid and time <span class="process-math">\(t\text{,}\)</span> the velocity at a nearby point <span class="process-math">\(\bx+\delta\bx\)</span> is given by</div>
+<div class="displaymath process-math" id="ex-general-deformation-fluid-element-6-1-1-4">
+\begin{equation*}
+\bu(\bx+\delta\bx,t)
+=\bu(\bx,t)+\frac12\bomega(\bx,t)\times\delta\bx
++\be(\bx,t)\delta\bx+\dots.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="ex-general-deformation-fluid-element-6-1-2">Explain why the three terms on the right-hand side of the expression in the previous part represent translation, rotation and pure strain, respectively (note that, for the purposes of this problem, you may assume that a flow is `purely straining’ if it equals a symmetric rate-of-strain tensor times a vector).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-6-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.9.d"><a tabindex="-1" href="#ex-general-deformation-fluid-element-6" title="Copy heading and permalink for Task 6.9.9.d" aria-label="Copy heading and permalink for Task 6.9.9.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-general-deformation-fluid-element-7"><h3 class="heading"><span class="codenumber">(e)</span></h3>
+<div class="para" id="ex-general-deformation-fluid-element-7-1-1">Explain why you would not expect the first two terms to contribute to the change in shape of the fluid element, meaning the shape change is entirely due to the third term.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="ex-general-deformation-fluid-element-7-1-2">Hence, explain why you would expect the fluid stress to be related to the third term and not to the first two.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-7-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.9.e"><a tabindex="-1" href="#ex-general-deformation-fluid-element-7" title="Copy heading and permalink for Task 6.9.9.e" aria-label="Copy heading and permalink for Task 6.9.9.e">🔗</a></div>
+</article>
+<article class="task exercise-like" id="ex-general-deformation-fluid-element-8"><h3 class="heading"><span class="codenumber">(f)</span></h3>
+<div class="para logical" id="ex-general-deformation-fluid-element-8-1-1">
+<div class="para">By diagonalising the rate-of-strain tensor, explain why it is possible to pick a Cartesian coordinate system such that the pure straining motion can be expressed as a combination of three independent expansions or contractions along three mutually perpendicular axes, that is</div>
+<div class="displaymath process-math" id="ex-general-deformation-fluid-element-8-1-1-1">
+\begin{equation*}
+\bu(\bx+\delta\bx,t)
+=\bu(\bx,t)+\frac12\bomega(\bx,t)\times\delta\bx
++\lambda_1\delta x_1+\lambda_2\delta x_2+\lambda_3\delta x_3+\dots,
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(\lambda_1+\lambda_2+\lambda_3=0\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.9.f"><a tabindex="-1" href="#ex-general-deformation-fluid-element-8" title="Copy heading and permalink for Task 6.9.9.f" aria-label="Copy heading and permalink for Task 6.9.9.f">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 6.9.9: General deformation of a fluid element"><a tabindex="-1" href="#ex-general-deformation-fluid-element" title="Copy heading and permalink for Exercise 6.9.9: General deformation of a fluid element" aria-label="Copy heading and permalink for Exercise 6.9.9: General deformation of a fluid element">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="exercise-velocity-decomposition"><h2 class="heading">
@@ -1266,50 +1316,50 @@ u_z=U(r)e^{\im\omega t}+{\mathrm{c.c.}},
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.9.16.b"><a tabindex="-1" href="#ws-viscousflows-18-4" title="Copy heading and permalink for Task 6.9.16.b" aria-label="Copy heading and permalink for Task 6.9.16.b">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 6.9.16: Solving the Navier–Stokes equations in spherical polar coordinates"><a tabindex="-1" href="#ws-viscousflows-18" title="Copy heading and permalink for Exercise 6.9.16: Solving the Navier–Stokes equations in spherical polar coordinates" aria-label="Copy heading and permalink for Exercise 6.9.16: Solving the Navier–Stokes equations in spherical polar coordinates">🔗</a></div>
 </article>
-<article class="exercise exercise-like" id="ws-viscousflows-19"><h2 class="heading">
+<article class="exercise exercise-like" id="ex-rigid-body-rotation-vorticity"><h2 class="heading">
 <span class="codenumber">17<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Rigid-body rotation and connection to vorticity.</span>
 </h2>
-<div class="introduction" id="ws-viscousflows-19-2">
-<div class="para" id="ws-viscousflows-19-2-1">In this question you will calculate the velocity field for a rigid-body rotation and show that the vorticity is twice the angular velocity of this motion.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-19-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="introduction" id="ex-rigid-body-rotation-vorticity-2">
+<div class="para" id="ex-rigid-body-rotation-vorticity-2-1">In this question you will calculate the velocity field for a rigid-body rotation and show that the vorticity is twice the angular velocity of this motion.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-rigid-body-rotation-vorticity-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="ws-viscousflows-19-2-2">This result can be generalised: for any flow, the vorticity is twice the local angular velocity of the fluid. This gives us intuition for the physical meaning of vorticity. Furthermore, it helps us understand what is happening when we take the curl of a vector field: the result is a measure of the local rotation of the field.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-19-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-rigid-body-rotation-vorticity-2-2">This result can be generalised: for any flow, the vorticity is twice the local angular velocity of the fluid. This gives us intuition for the physical meaning of vorticity. Furthermore, it helps us understand what is happening when we take the curl of a vector field: the result is a measure of the local rotation of the field.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-rigid-body-rotation-vorticity-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="ws-viscousflows-19-2-3">Consider a rigid-body rotation of a fluid with rotation vector <span class="process-math">\(\bOmega\)</span> about an axis through the fixed point <span class="process-math">\(\bx_0\text{,}\)</span> that is the fluid has angular velocity <span class="process-math">\(|\bOmega|\)</span> and rotation axis in the direction <span class="process-math">\(\hat{\bOmega}=\bOmega/|\bOmega|\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-19-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-rigid-body-rotation-vorticity-2-3">Consider a rigid-body rotation of a fluid with rotation vector <span class="process-math">\(\bOmega\)</span> about an axis through the fixed point <span class="process-math">\(\bx_0\text{,}\)</span> that is the fluid has angular velocity <span class="process-math">\(|\bOmega|\)</span> and rotation axis in the direction <span class="process-math">\(\hat{\bOmega}=\bOmega/|\bOmega|\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-rigid-body-rotation-vorticity-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
-<article class="task exercise-like" id="ws-viscousflows-19-3"><h3 class="heading"><span class="codenumber">(a)</span></h3>
-<div class="para logical" id="ws-viscousflows-19-3-1-1">
+<article class="task exercise-like" id="ex-rigid-body-rotation-vorticity-3"><h3 class="heading"><span class="codenumber">(a)</span></h3>
+<div class="para logical" id="ex-rigid-body-rotation-vorticity-3-1-1">
 <div class="para">Show that the velocity field at the point <span class="process-math">\(\bx\)</span> is</div>
-<div class="displaymath process-math" id="ws-viscousflows-19-3-1-1-2">
+<div class="displaymath process-math" id="ex-rigid-body-rotation-vorticity-3-1-1-2">
 \begin{equation*}
 \bu=\bOmega\times(\bx-\bx_0).
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-19-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-rigid-body-rotation-vorticity-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
-<details id="ws-viscousflows-19-3-2" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<details id="ex-rigid-body-rotation-vorticity-3-2" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="hint solution-like knowl__content">
-<div class="para" id="ws-viscousflows-19-3-2-1">Work out the direction and magnitude of the velocity at a point in this rigid-body rotation and show that <span class="process-math">\(\bOmega\times(\bx-\bx_0)\)</span> has the same magnitude and direction.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-19-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="ex-rigid-body-rotation-vorticity-3-2-1">Work out the direction and magnitude of the velocity at a point in this rigid-body rotation and show that <span class="process-math">\(\bOmega\times(\bx-\bx_0)\)</span> has the same magnitude and direction.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-rigid-body-rotation-vorticity-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Hint 6.9.17.a.1"><a tabindex="-1" href="#ws-viscousflows-19-3-2" title="Copy heading and permalink for Hint 6.9.17.a.1" aria-label="Copy heading and permalink for Hint 6.9.17.a.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Hint 6.9.17.a.1"><a tabindex="-1" href="#ex-rigid-body-rotation-vorticity-3-2" title="Copy heading and permalink for Hint 6.9.17.a.1" aria-label="Copy heading and permalink for Hint 6.9.17.a.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.17.a"><a tabindex="-1" href="#ws-viscousflows-19-3" title="Copy heading and permalink for Task 6.9.17.a" aria-label="Copy heading and permalink for Task 6.9.17.a">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.17.a"><a tabindex="-1" href="#ex-rigid-body-rotation-vorticity-3" title="Copy heading and permalink for Task 6.9.17.a" aria-label="Copy heading and permalink for Task 6.9.17.a">🔗</a></div>
 </article>
-<article class="task exercise-like" id="ws-viscousflows-19-4"><h3 class="heading"><span class="codenumber">(b)</span></h3>
-<div class="para logical" id="ws-viscousflows-19-4-1-1">
+<article class="task exercise-like" id="ex-rigid-body-rotation-vorticity-4"><h3 class="heading"><span class="codenumber">(b)</span></h3>
+<div class="para logical" id="ex-rigid-body-rotation-vorticity-4-1-1">
 <div class="para">Show that the vorticity of this flow is</div>
-<div class="displaymath process-math" id="ws-viscousflows-19-4-1-1-1">
+<div class="displaymath process-math" id="ex-rigid-body-rotation-vorticity-4-1-1-1">
 \begin{equation*}
 \bomega=\bnabla\times\bu=2\bOmega.
 \end{equation*}
 </div>
 <div class="para">As mentioned above, this result can be generalised to any flow: the vorticity vector gives twice the local angular velocity of the fluid.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-viscousflows-19-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-rigid-body-rotation-vorticity-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.17.b"><a tabindex="-1" href="#ws-viscousflows-19-4" title="Copy heading and permalink for Task 6.9.17.b" aria-label="Copy heading and permalink for Task 6.9.17.b">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 6.9.17: Rigid-body rotation and connection to vorticity"><a tabindex="-1" href="#ws-viscousflows-19" title="Copy heading and permalink for Exercise 6.9.17: Rigid-body rotation and connection to vorticity" aria-label="Copy heading and permalink for Exercise 6.9.17: Rigid-body rotation and connection to vorticity">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.17.b"><a tabindex="-1" href="#ex-rigid-body-rotation-vorticity-4" title="Copy heading and permalink for Task 6.9.17.b" aria-label="Copy heading and permalink for Task 6.9.17.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 6.9.17: Rigid-body rotation and connection to vorticity"><a tabindex="-1" href="#ex-rigid-body-rotation-vorticity" title="Copy heading and permalink for Exercise 6.9.17: Rigid-body rotation and connection to vorticity" aria-label="Copy heading and permalink for Exercise 6.9.17: Rigid-body rotation and connection to vorticity">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ws-viscousflows-20"><h2 class="heading">
 <span class="codenumber">18<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Hydrostatic pressure field.</span>

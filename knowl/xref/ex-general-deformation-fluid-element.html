@@ -23,7 +23,7 @@
 </h2>
 <div class="introduction">
 <div class="para">
-<em class="emphasis">Based on Exercise 6.7 in <a href="refs-references.html#ref-acheson" class="xref" data-knowl="./knowl/xref/ref-acheson.html" data-reveal-label="Reveal" data-close-label="Close" title="Bibliographic Entry 4">[4]</a>.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<em class="emphasis">This is a hard question based on Exercise 6.7 in <a href="refs-references.html#ref-acheson" class="xref" data-knowl="./knowl/xref/ref-acheson.html" data-reveal-label="Reveal" data-close-label="Close" title="Bibliographic Entry 4">[4]</a>.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para">In this exercise, you will consider the general deformation of a fluid element in an incompressible Newtonian fluid. You will show that the deformation can be expressed as a combination of three types of motion: translation, rotation and pure strain.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -64,9 +64,57 @@ e_{ij}=\frac12\left(\pd{u_i}{x_j}+\pd{u_j}{x_i}\right)
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.9.9.b"><a tabindex="-1" href="#ex-general-deformation-fluid-element-4" title="Copy heading and permalink for Task 6.9.9.b" aria-label="Copy heading and permalink for Task 6.9.9.b">🔗</a></div>
 </article>
 <article class="task exercise-like"><h3 class="heading"><span class="codenumber">(c)</span></h3>
-<div class="para">Explain why the three terms on the right-hand side of the expression in the previous part represent translation, rotation and pure strain, respectively.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para logical">
+<div class="para">Hence show that the velocity at point <span class="process-math">\(Q\)</span> can be expressed as</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bu_Q=\bu_P+\frac12\bomega_P\times\bs+\be_P\bs,
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(\bomega_P\)</span> is the vorticity and <span class="process-math">\(\be_P\)</span> is the rate-of-strain tensor at the point <span class="process-math">\(P\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 6.9.9.c"><a tabindex="-1" href="#ex-general-deformation-fluid-element-5" title="Copy heading and permalink for Task 6.9.9.c" aria-label="Copy heading and permalink for Task 6.9.9.c">🔗</a></div>
+</article>
+<article class="task exercise-like"><h3 class="heading"><span class="codenumber">(d)</span></h3>
+<div class="para logical">
+<div class="para">We may rewrite the formula as follows: for any point <span class="process-math">\(\bx\)</span> in the fluid and time <span class="process-math">\(t\text{,}\)</span> the velocity at a nearby point <span class="process-math">\(\bx+\delta\bx\)</span> is given by</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bu(\bx+\delta\bx,t)
+=\bu(\bx,t)+\frac12\bomega(\bx,t)\times\delta\bx
++\be(\bx,t)\delta\bx+\dots.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para">Explain why the three terms on the right-hand side of the expression in the previous part represent translation, rotation and pure strain, respectively (note that, for the purposes of this problem, you may assume that a flow is `purely straining’ if it equals a symmetric rate-of-strain tensor times a vector).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-6-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.9.d"><a tabindex="-1" href="#ex-general-deformation-fluid-element-6" title="Copy heading and permalink for Task 6.9.9.d" aria-label="Copy heading and permalink for Task 6.9.9.d">🔗</a></div>
+</article>
+<article class="task exercise-like"><h3 class="heading"><span class="codenumber">(e)</span></h3>
+<div class="para">Explain why you would not expect the first two terms to contribute to the change in shape of the fluid element, meaning the shape change is entirely due to the third term.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para">Hence, explain why you would expect the fluid stress to be related to the third term and not to the first two.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-7-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.9.e"><a tabindex="-1" href="#ex-general-deformation-fluid-element-7" title="Copy heading and permalink for Task 6.9.9.e" aria-label="Copy heading and permalink for Task 6.9.9.e">🔗</a></div>
+</article>
+<article class="task exercise-like"><h3 class="heading"><span class="codenumber">(f)</span></h3>
+<div class="para logical">
+<div class="para">By diagonalising the rate-of-strain tensor, explain why it is possible to pick a Cartesian coordinate system such that the pure straining motion can be expressed as a combination of three independent expansions or contractions along three mutually perpendicular axes, that is</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\bu(\bx+\delta\bx,t)
+=\bu(\bx,t)+\frac12\bomega(\bx,t)\times\delta\bx
++\lambda_1\delta x_1+\lambda_2\delta x_2+\lambda_3\delta x_3+\dots,
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(\lambda_1+\lambda_2+\lambda_3=0\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-general-deformation-fluid-element-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.9.9.f"><a tabindex="-1" href="#ex-general-deformation-fluid-element-8" title="Copy heading and permalink for Task 6.9.9.f" aria-label="Copy heading and permalink for Task 6.9.9.f">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise 6.9.9: General deformation of a fluid element"><a tabindex="-1" href="#ex-general-deformation-fluid-element" title="Copy heading and permalink for Exercise 6.9.9: General deformation of a fluid element" aria-label="Copy heading and permalink for Exercise 6.9.9: General deformation of a fluid element">🔗</a></div>
 </article><span class="incontext"><a class="internal" href="ws-viscousflows.html#ex-general-deformation-fluid-element">In Context</a></span>
 </body>
