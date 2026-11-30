@@ -1462,7 +1462,7 @@
     </subsection>
   </section>
 
-  <section xml:id="sec-linear-momentum-cons">
+  <section xml:id="sec-linear-momentum-conservation">
     <title>Conservation of linear momentum</title>
     <introduction>
       <figure xml:id="fig-small-cube">
@@ -4062,6 +4062,9 @@
           <em>Based on Problem 2.1 in <xref ref="ref-acheson"/>.</em>
         </p>
         <p>
+          Please complete <xref ref="definitions"/> before attempting this exercise.
+        </p>
+        <p>
           Give an order-of-magnitude estimate of the Reynolds number in each of the following situations:
         </p>
       </introduction>
@@ -4150,6 +4153,11 @@
       <introduction>
         <p>
           <em>Based on Problem 2.2 in <xref ref="ref-acheson"/></em>
+        </p>
+        <p>
+          Please complete <xref ref="definitions"/>
+          and <xref ref="boundaries-surfaces-interfaces"/>
+          before attempting this exercise.
         </p>
         <p>
           In this problem you will work through the nondimensionalisation of
@@ -4262,6 +4270,9 @@
     <exercise xml:id="ps-falling-ball-viscometer">
       <title>Falling ball viscometer</title>
       <introduction>
+        <p>
+          Please complete <xref ref="definitions"/> before attempting this exercise.
+        </p>
         <p>
           For slowly moving spheres, the resistive force is given by Stokes
           drag, and equals <m>3\pi\mu Du</m>, where <m>D</m> is the diameter of the sphere, <m>\mu</m>
@@ -4437,6 +4448,10 @@
       <title>New in 2026: Surface tension force due to curvature of free surface</title>
       <introduction>
         <p>
+          Please complete <xref ref="boundaries-surfaces-interfaces"/>
+          before attempting this exercise.
+        </p>
+        <p>
           An interface between two fluids has a coefficient of surface tension <m>\gamma</m>.
           At a particular point <m>\bx_0</m> on the interface,
           the interface has principal curvatures <m>\kappa_1</m> and <m>\kappa_2</m>.
@@ -4566,9 +4581,14 @@
       <title>Stress on a plate</title>
       <introduction>
         <p>
+          Please complete
+          <xref ref="subsec-newtonian-fluids"/>
+          before attempting this exercise.
+        </p>
+        <p>
           A rigid plate of length <m>L</m> is fixed along the line <m>y=kx</m> and has width
           <m>W</m> in the <m>z</m>-direction.
-          An incompressible fluid of density <m>\rho</m> and viscosity <m>\mu</m> flows steadily
+          An incompressible Newtonian fluid of density <m>\rho</m> and viscosity <m>\mu</m> flows steadily
           in the shaded region <m>y>kx</m>, shown in <xref ref="plate-sketch"/>.
         </p>
         <figure xml:id="plate-sketch">
@@ -4814,9 +4834,14 @@
       <title>Stress on a surface due to the pressure</title>
       <introduction>
         <p>
-          In this problem, you will calculate the resultant force on the cube shown in
-          <xref ref="fig-small-cube"/> due to the pressure in the surrounding fluid acting on the fluid
-          within the cube.
+          You can attempt this problem with knowledge you have gained
+          in previous chapters in this course.
+        </p>
+        <p>
+          In this problem, you will consider a fluid with a
+          defined pressure distribution and you will calculate the resultant force on the
+          cube shown in <xref ref="fig-small-cube"/> due to the pressure
+          in the surrounding fluid acting on the fluid within the cube.
           We will consider two different methods of calculating this force.
         </p>
         <p>
@@ -4912,6 +4937,11 @@
     <exercise xml:id="ex-channel-flow">
       <title>Analysis of flow in a channel</title>
       <introduction>
+        <p>
+          Please complete
+          <xref ref="subsec-newtonian-fluids"/>
+          before attempting this exercise.
+        </p>
         <p>
           A viscous incompressible fluid flows steadily between two stationary rigid boundaries
           at <m>y=\pm h</m>
@@ -5114,6 +5144,11 @@
       <introduction>
         <p>
           <em>Based on Exercises 6.1 and 6.2 in <xref ref="ref-acheson"/>.</em>
+        </p>
+        <p>
+          Please complete
+          <xref ref="subsec-newtonian-fluids"/>
+          before attempting this exercise.
         </p>
         <p>
           In this exercise, you will find an expression for force per unit volume acting
@@ -5319,6 +5354,14 @@
           Exercise 6.7 in <xref ref="ref-acheson"/>.</em>
         </p>
         <p>
+          Please complete
+          <xref ref="subsec-newtonian-fluids"/>
+          before attempting this exercise.
+        </p>
+        <p>
+          <em>This question has been updated for the 2026 edition.</em>
+        </p>
+        <p>
           In this exercise, you will consider the general deformation of a fluid element
           in an incompressible Newtonian fluid.
           You will show that the deformation can be expressed as a combination of
@@ -5454,6 +5497,11 @@
       </task>
       <task>
         <statement>
+          <p>
+            <em>
+              New in 2026: The remainder of this question has been updated this year.
+            </em>
+          </p>
           <p>
             Hence show that the velocity at point <m>Q</m> can be expressed as
             <me>
@@ -5628,6 +5676,10 @@
           <em>Based on Exercise 6.8 in <xref ref="ref-acheson"/>.</em>
         </p>
         <p>
+          This question can be attempted based on your knowledge
+          from previous sections of the course.
+        </p>
+        <p>
           In this problem, you will apply the equation from the previous problem
           <xref ref="ex-general-deformation-fluid-element"/>
           to a shear flow <m>\bu=(\beta y,0,0)</m>.
@@ -5710,6 +5762,11 @@
     <exercise xml:id="ps-Cauchy-equation">
       <title>Derivation of the Cauchy equation</title>
       <introduction>
+        <p>
+          Please complete
+          <xref ref="sec-linear-momentum-conservation"/>
+          before attempting this exercise.
+        </p>
         <p>
           In this problem, you will derive the Cauchy equation
           <xref ref="eqn-cauchy-equation"/> for the conservation of linear momentum
@@ -5848,6 +5905,11 @@
     <exercise xml:id="ex-limits-low-high-Reynolds">
       <title>Limits of low and high Reynolds number</title>
       <introduction>
+        <p>
+          Please complete
+          <xref ref="sec-linear-momentum-conservation"/>
+          before attempting this exercise.
+        </p>
         <p>
           An incompressible Newtonian fluid with density <m>\rho</m> and
           shear viscosity <m>\mu</m> flows in a space with
@@ -6111,9 +6173,15 @@
         </solution>
       </task>
     </exercise>
+
     <exercise xml:id="ex-hagen-poiseuille-flow">
       <title>Hagen<ndash/>Poiseuille flow</title>
       <introduction>
+        <p>
+          Please complete
+          <xref ref="sec-exact-solutions"/>
+          before attempting this exercise.
+        </p>
         <p>
           In this exercise you will review the derivation of Poiseuille flow and prove the
           Hagen<ndash/>Poiseuille formula <xref ref="hagen-poiseuille-formula"/>.
@@ -6159,9 +6227,15 @@
         </solution>
       </task>
     </exercise>
+
     <exercise>
       <title>Flow outside a cylinder</title>
       <introduction>
+        <p>
+          Please complete
+          <xref ref="sec-exact-solutions"/>
+          before attempting this exercise.
+        </p>
         <p>
           A Newtonian incompressible fluid of density <m>\rho</m> and
           shear viscosity <m>\mu</m> surrounds a circular cylinder of radius <m>a</m>.
@@ -6312,6 +6386,11 @@
     <exercise>
       <title>Oscillating flow in a pipe</title>
       <introduction>
+        <p>
+          Please complete
+          <xref ref="sec-exact-solutions"/>
+          before attempting this exercise.
+        </p>
         <p>
           In this exercise, you will derive the equations for flow in a circular pipe,
           driven by an oscillating pressure gradient
@@ -6503,9 +6582,15 @@
         </statement>
       </task>
     </exercise>
+
     <exercise>
       <title>Solving the Navier<ndash/>Stokes equations in spherical polar coordinates</title>
       <introduction>
+        <p>
+          Please complete
+          <xref ref="sec-exact-solutions"/>
+          before attempting this exercise.
+        </p>
         <p>
           A Newtonian incompressible fluid of density <m>\rho</m> and shear viscosity <m>\mu</m>
           flows in three dimensions.
@@ -6636,6 +6721,13 @@
     <exercise xml:id="ex-rigid-body-rotation-vorticity">
       <title>Rigid-body rotation and connection to vorticity</title>
       <introduction>
+        <p>
+          <em>New question for 2026</em>
+        </p>
+        <p>
+          You can complete this question based on your knowledge
+          from previous sections of this course.
+        </p>
         <p>
           In this question you will calculate
           the velocity field for a rigid-body rotation
@@ -6801,6 +6893,14 @@
       <title>Hydrostatic pressure field</title>
       <introduction>
         <p>
+          <em>New question for 2026</em>
+        </p>
+        <p>
+          Please complete
+          <xref ref="sec-linear-momentum-conservation"/>
+          before attempting this exercise.
+        </p>
+        <p>
           In this exercise, you will derive the hydrostatic pressure field
           in a fluid at rest under the influence of gravity.
         </p>
@@ -6964,6 +7064,11 @@
     <exercise xml:id="ex-hw-analysis-of-flow-in-a-pipe">
       <title>Analysis of flow in a pipe</title>
       <introduction>
+        <p>
+          Please complete
+          <xref ref="subsec-newtonian-fluids"/>
+          before attempting this exercise.
+        </p>
         <p>
           <em>It might help to try <xref ref="ex-channel-flow"/> before attempting this problem.</em>
         </p>
@@ -7204,6 +7309,11 @@
           <em>Based on Exercise 6.6 in <xref ref="ref-acheson"/>.</em>
         </p>
         <p>
+          Please complete
+          <xref ref="subsec-newtonian-fluids"/>
+          before attempting this exercise.
+        </p>
+        <p>
           Consider an incompressible Newtonian fluid flowing with velocity <m>\bu=\bOmega\times\bx</m>,
           where <m>\bOmega</m> is a constant vector.
           Since <m>\bOmega</m> is constant, for simplicity you may assume that <m>\bOmega=\Omega\bk</m>.
@@ -7330,6 +7440,11 @@
       <introduction>
         <p>
           <em>Based on problem 2.8 in <xref ref="ref-acheson"/>.</em>
+        </p>
+        <p>
+          Please complete
+          <xref ref="sec-linear-momentum-conservation"/>
+          before attempting this exercise.
         </p>
         <p>
           An incompressible Newtonian fluid fills <m>\mathbb{R}^3</m>.
@@ -7523,6 +7638,11 @@
       </title>
       <introduction>
         <p>
+          Please complete
+          <xref ref="subsec-newtonian-fluids"/>
+          before attempting this exercise.
+        </p>
+        <p>
           For each of the following flows of an incompressible Newtonian fluid
           of density <m>\rho</m> and shear viscosity <m>\mu</m>,
           (i) check that the flow is incompressible,
@@ -7705,6 +7825,11 @@
     <exercise xml:id="ex-hw-sphere-flow">
       <introduction>
         <p>
+          Please complete
+          <xref ref="definitions"/>
+          before attempting this exercise.
+        </p>
+        <p>
           A tethered sphere of radius <m>a</m> is surrounded by a flowing
           incompressible Newtonian fluid
           of density <m>\rho</m> and shear viscosity <m>\mu</m>.
@@ -7771,6 +7896,11 @@
     <exercise xml:id="ex-hw-channel-flow">
       <title>Channel flow</title>
       <introduction>
+        <p>
+          Please complete
+          <xref ref="sec-exact-solutions"/>
+          before attempting this exercise.
+        </p>
         <p>
           A Newtonian viscous fluid flows steadily in the <m>+x</m>-direction in two dimensions
           between plates at <m>y=\pm d</m>. You may neglect gravity in this problem.
@@ -7941,6 +8071,11 @@
     <exercise xml:id="ex-hw-wavy-walled-pipe">
       <title>Wavy-walled pipe</title>
       <introduction>
+        <p>
+          Please complete
+          <xref ref="sec-exact-solutions"/>
+          before attempting this exercise.
+        </p>
         <p>
           A long cylindrical pipe with slowly varying radius <m>R(z)</m>
           is aligned with its axis pointing in the <m>z</m>-direction.
