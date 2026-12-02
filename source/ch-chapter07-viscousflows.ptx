@@ -3728,10 +3728,7 @@
     </remark>
     </example>
     <example xml:id="example-womersley-flow">
-      <title>Womersley flow (non-examinable)</title>
-      <p>
-        <em>This section is non-examinable.</em>
-      </p>
+      <title>Womersley flow</title>
       <p>
         Womersley flow occurs in pipes in which there is an imposed oscillating pressure gradient.
         Characteristics of this flow are often seen in blood flow in arteries,
@@ -3828,6 +3825,11 @@
           \quad\Rightarrow\quad
           \dd{^2U}{r^2}+\frac1r\dd{U}{r}-\frac{\im\omega\rho}{\mu}U=-\frac{G_0}{2\mu}.
         </me>
+      </p>
+      <p>
+        <em>The remainder of this section is non-examinable.</em>
+      </p>
+      <p>
         This is a linear, second-order, non-constant-coefficient,
         non-homogeneous ordinary differential equation for <m>U</m>.
         We can therefore solve it as a complementary function <m>U_{cf}</m>
