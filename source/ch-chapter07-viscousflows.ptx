@@ -2774,6 +2774,9 @@
       thus removing the problem of the nonlinear term.
       In this section, we present a few of the more well known exact solutions.
       <em>N.B.</em> In all of the examples in this section we neglect gravity.
+      To account for gravity, add <m>\rho\bg\cdot\bx</m> onto
+      the solution for the pressure field,
+      see <xref ref="ex-hydrostatic-pressure-field-removing-gravity"/>.
     </p>
 
     <example xml:id="subsec-shear-flow">
@@ -6938,7 +6941,7 @@
           </p>
         </solution>
       </task>
-      <task>
+      <task xml:id="ex-hydrostatic-pressure-field-compute-pressure">
         <statement>
           <p>
             Show that, if we take the acceleration due to gravity to be
@@ -6975,10 +6978,43 @@
           </p>
         </solution>
       </task>
+      <task xml:id="ex-hydrostatic-pressure-field-removing-gravity">
+        <statement>
+          <p>
+            <em>This part added Dec 2026.</em>
+          </p>
+          <p>
+            Now consider the general case of a fluid that is moving.
+            Make the substitution <m>p=\tilde{p}+\rho\bg\cdot\bx</m>
+            in the Navier<ndash/>Stokes equations.
+            What do you notice about the equations governing <m>\bu</m> and <m>\tilde{p}</m>?
+            We may use this approach to `remove' the effect of gravity from the equations.
+            Thus we may solve the Navier<ndash/>Stokes and continuity equations
+            without gravity and simply add on <m>\rho\bg\cdot\bx</m> to the pressure field
+            to account for the effect of gravity.
+          </p>
+        </statement>
+        <solution>
+          <p>
+            Substituting <m>p=\tilde{p}+\rho\bg\cdot\bx</m> into
+            the Navier<ndash/>Stokes equations gives
+            <me>
+              \rho\left(\pd{\bu}{t}+\bu\cdot\bnabla\bu\right)
+              =-\bnabla(\tilde{p}+\rho\bg\cdot\bx)+\mu\nabla^2\bu+\rho\bg
+              =-\bnabla\tilde{p}-\rho\bg+\mu\nabla^2\bu+\rho\bg
+              =-\bnabla\tilde{p}+\mu\nabla^2\bu.
+            </me>
+            Hence the equations governing <m>\bu</m> and <m>\tilde{p}</m>
+            are the same as those for a fluid without gravity.
+          </p>
+        </solution>
+      </task>
       <task>
         <statement>
           <p>
-            Extend this result to the case of a fluid in a box that
+            In this part, you will go back to the fluid at rest, extending the result of
+            <xref ref="ex-hydrostatic-pressure-field-compute-pressure" />
+            to the case of a fluid in a box that
             is accelerating with constant acceleration vector
             <m>\ba=(a_1,a_2,a_3)</m> with respect to a fixed frame of reference.
             You may assume that the fluid is at rest with respect to the box.
