@@ -447,7 +447,7 @@ eBookConfig.enable_chatcodes =  false;
 <h1 class="heading hide-type">
 <span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.8</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Examples of solutions to the Navier–Stokes equations</span>
 </h1>
-<div class="para" id="sec-exact-solutions-2">There is a remarkably small number of types of exact solutions to the Navier–Stokes <a href="sec-linear-momentum-conservation.html#eqn-navierstokes" class="xref" data-knowl="./knowl/xref/eqn-navierstokes.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.5.1">(6.5.1)</a> and continuity <a href="sec-incompressible.html#eqn-incompressibledef" class="xref" data-knowl="./knowl/xref/eqn-incompressibledef.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.4.2">(3.4.2)</a> equations. A particular reason for this is the nonlinear term <span class="process-math">\(\bu\cdot\bnabla\bu\text{,}\)</span> which makes it difficult to find mathematically exact solutions, and indeed, many of the known exact solutions have <span class="process-math">\(\bu\cdot\bnabla\bu=\bzero\text{,}\)</span> thus removing the problem of the nonlinear term. In this section, we present a few of the more well known exact solutions. <em class="emphasis">N.B.</em> In all of the examples in this section we neglect gravity.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-exact-solutions-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-exact-solutions-2">There is a remarkably small number of types of exact solutions to the Navier–Stokes <a href="sec-linear-momentum-conservation.html#eqn-navierstokes" class="xref" data-knowl="./knowl/xref/eqn-navierstokes.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.5.1">(6.5.1)</a> and continuity <a href="sec-incompressible.html#eqn-incompressibledef" class="xref" data-knowl="./knowl/xref/eqn-incompressibledef.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 3.4.2">(3.4.2)</a> equations. A particular reason for this is the nonlinear term <span class="process-math">\(\bu\cdot\bnabla\bu\text{,}\)</span> which makes it difficult to find mathematically exact solutions, and indeed, many of the known exact solutions have <span class="process-math">\(\bu\cdot\bnabla\bu=\bzero\text{,}\)</span> thus removing the problem of the nonlinear term. In this section, we present a few of the more well known exact solutions. <em class="emphasis">N.B.</em> In all of the examples in this section we neglect gravity. To account for gravity, add <span class="process-math">\(\rho\bg\cdot\bx\)</span> onto the solution for the pressure field, see <a href="ws-viscousflows.html#ex-hydrostatic-pressure-field-removing-gravity" class="xref" data-knowl="./knowl/xref/ex-hydrostatic-pressure-field-removing-gravity.html" data-reveal-label="Reveal" data-close-label="Close" title="Task 6.9.18.c">Task 6.9.18.c</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-exact-solutions-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="example example-like" id="subsec-shear-flow"><h2 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.8.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Shear flow.</span>
@@ -1316,38 +1316,35 @@ p=p_0+\frac{3\mu Ua}{2r^2}\cos\theta,
 </article><div class="autopermalink" aria-hidden="true" data-description="Example 6.8.6: Low-Reynolds-number flow past a sphere (non-examinable)"><a tabindex="-1" href="#sec-low-Reynolds-number-sphere" title="Copy heading and permalink for Example 6.8.6: Low-Reynolds-number flow past a sphere (non-examinable)" aria-label="Copy heading and permalink for Example 6.8.6: Low-Reynolds-number flow past a sphere (non-examinable)">🔗</a></div>
 </article>
 <article class="example example-like" id="example-womersley-flow"><h2 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.8.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Womersley flow (non-examinable).</span>
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.8.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Womersley flow.</span>
 </h2>
-<div class="para" id="example-womersley-flow-2">
-<em class="emphasis">This section is non-examinable.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para logical" id="example-womersley-flow-3">
+<div class="para logical" id="example-womersley-flow-2">
 <div class="para">Womersley flow occurs in pipes in which there is an imposed oscillating pressure gradient. Characteristics of this flow are often seen in blood flow in arteries, since the flow and pressure gradient are unsteady. As for the derivation of Poiseuille flow, we consider a long, circular cylindrical pipe of radius <span class="process-math">\(a\text{,}\)</span> and work in cylindrical polar coordinates centred on the axis of the pipe. We make the following assumptions:</div>
-<ul class="disc" id="example-womersley-flow-3-2">
-<li id="example-womersley-flow-3-2-1">
-<div class="para" id="example-womersley-flow-3-2-1-1">The flow is <em class="emphasis">fully developed</em>; thus <span class="process-math">\(\partial\bu/\partial z=0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-3-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<ul class="disc" id="example-womersley-flow-2-2">
+<li id="example-womersley-flow-2-2-1">
+<div class="para" id="example-womersley-flow-2-2-1-1">The flow is <em class="emphasis">fully developed</em>; thus <span class="process-math">\(\partial\bu/\partial z=0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#example-womersley-flow-3-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#example-womersley-flow-2-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="example-womersley-flow-3-2-2">
-<div class="para" id="example-womersley-flow-3-2-2-1">The flow is <em class="emphasis">axisymmetric</em>; thus <span class="process-math">\(\partial\bu/\partial\theta=\partial p/\partial\theta=0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="example-womersley-flow-2-2-2">
+<div class="para" id="example-womersley-flow-2-2-2-1">The flow is <em class="emphasis">axisymmetric</em>; thus <span class="process-math">\(\partial\bu/\partial\theta=\partial p/\partial\theta=0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#example-womersley-flow-3-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#example-womersley-flow-2-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="example-womersley-flow-3-2-3">
-<div class="para" id="example-womersley-flow-3-2-3-1">The flow has a <em class="emphasis">symmetry</em> in a diameter of the cross-section. In turn this means there is no swirl in the flow, and thus <span class="process-math">\(u_\theta=0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-3-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="example-womersley-flow-2-2-3">
+<div class="para" id="example-womersley-flow-2-2-3-1">The flow has a <em class="emphasis">symmetry</em> in a diameter of the cross-section. In turn this means there is no swirl in the flow, and thus <span class="process-math">\(u_\theta=0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-2-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#example-womersley-flow-3-2-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#example-womersley-flow-2-2-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
 <div class="para">The derivation proceed similarly to that of Poiseuille flow (so we cover it quite briefly here). With the assumptions, the continuity equation reduces to</div>
-<div class="displaymath process-math" id="example-womersley-flow-3-3">
+<div class="displaymath process-math" id="example-womersley-flow-2-3">
 \begin{equation*}
 \frac1r\pd{}{r}\left(ru_r\right)=0,
 \end{equation*}
 </div>
 <div class="para">which gives <span class="process-math">\(u_r\propto1/r\text{,}\)</span> whereupon the boundary condition implies that the constant of proportionality is zero, and hence <span class="process-math">\(u_r=0\text{.}\)</span> Thus the only flow component is the axial flow, <span class="process-math">\(u_z\text{,}\)</span> which, according to the assumptions, is a function of <span class="process-math">\(r\)</span> and <span class="process-math">\(t\)</span> only (and does not depend on either <span class="process-math">\(\theta\)</span> or <span class="process-math">\(z\)</span>). The radial and azimuthal components of the Navier–Stokes equation reduce to the equations</div>
-<div class="displaymath process-math" id="example-womersley-flow-3-12">
+<div class="displaymath process-math" id="example-womersley-flow-2-12">
 \begin{equation*}
 \pd{p}{r}=\pd{p}{\theta}=0,
 \end{equation*}
@@ -1360,23 +1357,23 @@ p=p_0+\frac{3\mu Ua}{2r^2}\cos\theta,
 </div>
 <div class="para">Consider what happens to the three terms in this equation at fixed values of <span class="process-math">\(t\)</span> and <span class="process-math">\(r\)</span> as <span class="process-math">\(z\)</span> alone is varied. Since <span class="process-math">\(u_z\)</span> is not a function of <span class="process-math">\(z\text{,}\)</span> the only term that can vary is <span class="process-math">\(\pd{p}{z}\text{,}\)</span> while the other two terms stay constant. Since equality must be maintained this shows that, in fact, <span class="process-math">\(\pd{p}{z}\)</span> must be fixed as <span class="process-math">\(z\)</span> varies, and thus <span class="process-math">\(p=A(t)z+B(t)\text{,}\)</span> where <span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> are unknown functions of time. We set <span class="process-math">\(G(t)=-A(t)\)</span> to be the pressure gradient of the flow at time <span class="process-math">\(t\text{.}\)</span>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="example-womersley-flow-4">
+<div class="para logical" id="example-womersley-flow-3">
 <div class="para">In Poiseuille flow <span class="process-math">\(G\)</span> is fixed in time, but in Womersley flow we set <span class="process-math">\(G(t)=G_0\cos\omega t\text{,}\)</span> where <span class="process-math">\(G_0\)</span> is constant (by fixing the origin of time we may fix <span class="process-math">\(G_0\)</span> to be real and positive). We can write this as</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-axialNS.html ./knowl/xref/fig-bessel-functions-first-kind.html ./knowl/xref/fig-bessel-functions-second-kind.html" id="example-womersley-flow-4-5">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-axialNS.html" id="example-womersley-flow-3-5">
 \begin{equation*}
 G(t)=\frac{G_0}{2}e^{\im\omega t}+\mathrm{c.c.},
 \end{equation*}
 </div>
 <div class="para">where <span class="process-math">\(\mathrm{c.c.}\)</span> denotes the complex conjugate. We try a solution of the form</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-axialNS.html ./knowl/xref/fig-bessel-functions-first-kind.html ./knowl/xref/fig-bessel-functions-second-kind.html" id="eq-ansatz-uz">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-axialNS.html" id="eq-ansatz-uz">
 \begin{equation}
 u_z(r,t)=U(r)e^{\im\omega t}+\mathrm{c.c.},\tag{6.8.14}
 \end{equation}
 </div>
 <div class="para">where <span class="process-math">\(U\)</span> is a complex-valued function, and, substituting this into <a href="sec-exact-solutions.html#eq-axialNS" class="xref" data-knowl="./knowl/xref/eq-axialNS.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.8.13">(6.8.13)</a>, we obtain</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-axialNS.html ./knowl/xref/fig-bessel-functions-first-kind.html ./knowl/xref/fig-bessel-functions-second-kind.html" id="example-womersley-flow-4-10">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-axialNS.html" id="example-womersley-flow-3-10">
 \begin{align*}
 &amp;\rho\im\omega Ue^{\im\omega t}-\rho\im\omega\overline{U}e^{-\im\omega t}
 =\frac{G_0}2e^{\im\omega t}+\frac{G_0}2e^{-\im\omega t}
@@ -1388,33 +1385,39 @@ u_z(r,t)=U(r)e^{\im\omega t}+\mathrm{c.c.},\tag{6.8.14}
 \end{align*}
 </div>
 <div class="para">This equation must be true for all values of <span class="process-math">\(t\text{,}\)</span> which means that both of the expressions in brackets <span class="process-math">\(\{\}\)</span> must be be zero. Since the two bracketed expressions are complex conjugates of one another, we only need to consider the first bracket. Thus</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-axialNS.html ./knowl/xref/fig-bessel-functions-first-kind.html ./knowl/xref/fig-bessel-functions-second-kind.html" id="example-womersley-flow-4-13">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-axialNS.html" id="example-womersley-flow-3-13">
 \begin{equation*}
 \im\omega\rho U-\frac{G_0}2-\mu\frac1r\dd{}{r}\left(r\dd{U}{r}\right)=0
 \quad\Rightarrow\quad
 \dd{^2U}{r^2}+\frac1r\dd{U}{r}-\frac{\im\omega\rho}{\mu}U=-\frac{G_0}{2\mu}.
 \end{equation*}
 </div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="example-womersley-flow-4">
+<em class="emphasis">The remainder of this section is non-examinable.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="example-womersley-flow-5">
 <div class="para">This is a linear, second-order, non-constant-coefficient, non-homogeneous ordinary differential equation for <span class="process-math">\(U\text{.}\)</span> We can therefore solve it as a complementary function <span class="process-math">\(U_{cf}\)</span> plus a particular integral <span class="process-math">\(U_{pi}\text{.}\)</span> The particular integral is given by</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-axialNS.html ./knowl/xref/fig-bessel-functions-first-kind.html ./knowl/xref/fig-bessel-functions-second-kind.html" id="example-womersley-flow-4-17">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-bessel-functions-first-kind.html ./knowl/xref/fig-bessel-functions-second-kind.html" id="example-womersley-flow-5-4">
 \begin{equation*}
 U_{pi}=\frac{G_0}{2\im\omega\rho}.
 \end{equation*}
 </div>
 <div class="para">To find the complementary function we must solve</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-axialNS.html ./knowl/xref/fig-bessel-functions-first-kind.html ./knowl/xref/fig-bessel-functions-second-kind.html" id="example-womersley-flow-4-18">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-bessel-functions-first-kind.html ./knowl/xref/fig-bessel-functions-second-kind.html" id="example-womersley-flow-5-5">
 \begin{equation*}
 \dd{^2U_{cf}}{r^2}+\frac1r\dd{U_{cf}}{r}-\frac{\im\omega\rho}{\mu}U_{cf}=0,
 \end{equation*}
 </div>
 <div class="para">and substituting <span class="process-math">\(s=(\sqrt{-\im\omega/\nu})r\)</span> and simplifying, we remove the coefficients on the left-hand side to obtain</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-axialNS.html ./knowl/xref/fig-bessel-functions-first-kind.html ./knowl/xref/fig-bessel-functions-second-kind.html" id="example-womersley-flow-4-20">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/fig-bessel-functions-first-kind.html ./knowl/xref/fig-bessel-functions-second-kind.html" id="example-womersley-flow-5-7">
 \begin{equation*}
 \dd{^2U_{cf}}{s^2}+\frac1s\dd{U_{cf}}{s}+U_{cf}=0.
 \end{equation*}
 </div>
 <div class="para">This equation is the standard form of a special equation called Bessel’s equation. The two linearly independent solutions are called Bessel functions of order zero, and they are denoted <span class="process-math">\(J_0\)</span> and <span class="process-math">\(Y_0\text{,}\)</span> see <a href="sec-exact-solutions.html#fig-bessel-functions-first-kind" class="xref" data-knowl="./knowl/xref/fig-bessel-functions-first-kind.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 6.30">Figure 6.30</a> and <a href="sec-exact-solutions.html#fig-bessel-functions-second-kind" class="xref" data-knowl="./knowl/xref/fig-bessel-functions-second-kind.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 6.31">Figure 6.31</a>.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="fig-bessel-functions-first-kind"><div class="image-box" style="width: 80%; margin-left: 10%; margin-right: 10%;"><img src="external/ch-chapter07-Bessel_Functions_1st_Kind_n0_1_2-eps-converted-to.jpg" class="contained"></div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.30<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Bessel functions of the first kind <span class="process-math">\(J_0\text{,}\)</span> <span class="process-math">\(J_1\)</span> and <span class="process-math">\(J_2\)</span> (from Wikipedia entry on Bessel functions).<div class="autopermalink" aria-hidden="true" data-description="Figure 6.30"><a tabindex="-1" href="#fig-bessel-functions-first-kind" title="Copy heading and permalink for Figure 6.30" aria-label="Copy heading and permalink for Figure 6.30">🔗</a></div></figcaption>
@@ -1422,15 +1425,15 @@ U_{pi}=\frac{G_0}{2\im\omega\rho}.
 <figure class="figure figure-like" id="fig-bessel-functions-second-kind"><div class="image-box" style="width: 80%; margin-left: 10%; margin-right: 10%;"><img src="external/ch-chapter-07-Bessel_Functions_2nd_Kind_n0_1_2-eps-converted-to.jpg" class="contained"></div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.31<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Bessel functions of the second kind <span class="process-math">\(Y_0\text{,}\)</span> <span class="process-math">\(Y_1\)</span> and <span class="process-math">\(Y_2\)</span> (from Wikipedia entry on Bessel functions).<div class="autopermalink" aria-hidden="true" data-description="Figure 6.31"><a tabindex="-1" href="#fig-bessel-functions-second-kind" title="Copy heading and permalink for Figure 6.31" aria-label="Copy heading and permalink for Figure 6.31">🔗</a></div></figcaption>
 </figure>
-<div class="para logical" id="example-womersley-flow-7">
+<div class="para logical" id="example-womersley-flow-8">
 <div class="para">We therefore obtain the complementary function</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-ansatz-uz.html ./knowl/xref/eq-ansatz-uz.html" id="example-womersley-flow-7-1">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-ansatz-uz.html ./knowl/xref/eq-ansatz-uz.html" id="example-womersley-flow-8-1">
 \begin{equation*}
 U_{cf}=C_1J_0(s)+C_2Y_0(s),
 \end{equation*}
 </div>
 <div class="para">where <span class="process-math">\(C_1\)</span> and <span class="process-math">\(C_2\)</span> are constants of integration, and thus</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-ansatz-uz.html ./knowl/xref/eq-ansatz-uz.html" id="example-womersley-flow-7-4">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-ansatz-uz.html ./knowl/xref/eq-ansatz-uz.html" id="example-womersley-flow-8-4">
 \begin{align*}
 U=U_{cf}+U_{pi}
 =&amp;C_1J_0\left(\sqrt{\frac{-\im\omega}{\nu}}r\right)+C_2Y_0\left(\sqrt{\frac{-\im\omega}{\nu}}r\right)+\frac{G_0}{2\im\omega\rho}\\
@@ -1438,33 +1441,33 @@ U=U_{cf}+U_{pi}
 \end{align*}
 </div>
 <div class="para">where the Womersley number <span class="process-math">\(\alpha\)</span> is a dimensionless parameter defined by</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-ansatz-uz.html ./knowl/xref/eq-ansatz-uz.html" id="example-womersley-flow-7-6">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-ansatz-uz.html ./knowl/xref/eq-ansatz-uz.html" id="example-womersley-flow-8-6">
 \begin{equation*}
 \alpha=\sqrt{\frac{\omega}{\nu}}.
 \end{equation*}
 </div>
 <div class="para">To find the constants <span class="process-math">\(C_1\)</span> and <span class="process-math">\(C_2\)</span> we apply the boundary conditions and regularity conditions at the origin <span class="process-math">\(r=0\)</span> (as we did for Poiseuille flow):</div>
-<ul class="disc" id="example-womersley-flow-7-10">
-<li id="example-womersley-flow-7-10-1">
-<div class="para" id="example-womersley-flow-7-10-1-1">At <span class="process-math">\(r=0\text{:}\)</span> The function <span class="process-math">\(Y_0(x)\)</span> tends to infinity as <span class="process-math">\(x\rightarrow0\)</span> and so contributions from <span class="process-math">\(Y_0((\sqrt{-\im\omega/\nu})r)\)</span> are not allowed, meaning that <span class="process-math">\(C_2\)</span> must be set to zero.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-7-10-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<ul class="disc" id="example-womersley-flow-8-10">
+<li id="example-womersley-flow-8-10-1">
+<div class="para" id="example-womersley-flow-8-10-1-1">At <span class="process-math">\(r=0\text{:}\)</span> The function <span class="process-math">\(Y_0(x)\)</span> tends to infinity as <span class="process-math">\(x\rightarrow0\)</span> and so contributions from <span class="process-math">\(Y_0((\sqrt{-\im\omega/\nu})r)\)</span> are not allowed, meaning that <span class="process-math">\(C_2\)</span> must be set to zero.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-8-10-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#example-womersley-flow-7-10-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#example-womersley-flow-8-10-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="example-womersley-flow-7-10-2">
-<div class="para logical" id="example-womersley-flow-7-10-2-1">
+<li id="example-womersley-flow-8-10-2">
+<div class="para logical" id="example-womersley-flow-8-10-2-1">
 <div class="para">At <span class="process-math">\(r=a\text{:}\)</span> The no-slip boundary condition is <span class="process-math">\(u_z=0\)</span> at the wall for all times, which from <a href="sec-exact-solutions.html#eq-ansatz-uz" class="xref" data-knowl="./knowl/xref/eq-ansatz-uz.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.8.14">(6.8.14)</a> means that <span class="process-math">\(U\)</span> must also be zero at <span class="process-math">\(r=a\text{.}\)</span> Substituting into the solution for <span class="process-math">\(U\)</span> gives</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-ansatz-uz.html" id="example-womersley-flow-7-10-2-1-7">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-ansatz-uz.html" id="example-womersley-flow-8-10-2-1-7">
 \begin{equation*}
 C_1=-\frac{G_0}{2\im\omega\rho J_0(\sqrt{-\im}\alpha)}.
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-7-10-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-8-10-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#example-womersley-flow-7-10-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#example-womersley-flow-8-10-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
 <div class="para">Hence</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-ansatz-uz.html ./knowl/xref/eq-ansatz-uz.html" id="example-womersley-flow-7-11">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-ansatz-uz.html ./knowl/xref/eq-ansatz-uz.html" id="example-womersley-flow-8-11">
 \begin{equation*}
 U=\frac{G_0}{2\im\omega\rho}\left(1-\frac{J_0(\sqrt{-\im}\alpha r/a)}{J_0(\sqrt{-\im}\alpha)}\right),
 \end{equation*}
@@ -1476,44 +1479,44 @@ u_z=-\frac{\im G_0}{2\omega\rho}\left(1-\frac{J_0(\sqrt{-\im}\alpha r/a)}{J_0(\s
 \end{equation}
 </div>
 <div class="para">This is Womersley flow, which was first described by Womersley in 1955. The nondimensionalised flow profile is</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-ansatz-uz.html ./knowl/xref/eq-ansatz-uz.html" id="example-womersley-flow-7-14">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-ansatz-uz.html ./knowl/xref/eq-ansatz-uz.html" id="example-womersley-flow-8-14">
 \begin{equation*}
 u_z^*=-\frac{\im}{2}\left(1-\frac{J_0(\sqrt{-\im}\alpha r^*)}{J_0(\sqrt{-\im}\alpha)}\right)e^{\im t^*}+\mathrm{c.c.},\label{eq:womersleyflownondim}
 \end{equation*}
 </div>
 <div class="para">where <span class="process-math">\(u_z^*=u_z/(G_0/(\omega\rho))\text{,}\)</span> <span class="process-math">\(r^*=r/a\text{,}\)</span> <span class="process-math">\(t^*=\omega t\text{.}\)</span> This nondimensionalisation shows that the flow is characterised by a single parameter, the Womersley number, <span class="process-math">\(\alpha\)</span> (as opposed to 4 dimensional parameters: <span class="process-math">\(\rho\text{,}\)</span> <span class="process-math">\(\mu\text{,}\)</span> <span class="process-math">\(a\)</span> and <span class="process-math">\(\omega\)</span>). Sketches of the flow profiles for different values of <span class="process-math">\(\alpha\)</span> are given in Figure~\ref{fig:womersley} and some movies will be shown in the lecture.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="fig-womserley-number-effect"><div class="image-box" style="width: 80%; margin-left: 10%; margin-right: 10%;"><img src="external/ch-chapter07-low-medium-high-womersley-number.jpg" class="contained"></div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.32<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Snapshots of sketches of Womersley flow profiles for various Womersley numbers. (a) Low Womersley number (profile is Poiseuille flow multiplied by a time-dependent factor), (b) intermediate Womersley number, (c) high Womersley number (profile is flat across the interior with a boundary layer in which the flow oscillates rapidly).<div class="autopermalink" aria-hidden="true" data-description="Figure 6.32"><a tabindex="-1" href="#fig-womserley-number-effect" title="Copy heading and permalink for Figure 6.32" aria-label="Copy heading and permalink for Figure 6.32">🔗</a></div></figcaption>
 </figure>
-<article class="remark remark-like" id="example-womersley-flow-9"><h3 class="heading">
+<article class="remark remark-like" id="example-womersley-flow-10"><h3 class="heading">
 <span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.8.11</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3>
-<div class="para" id="example-womersley-flow-9-1">We may do a similar analysis for any prescribed periodic pressure gradient <span class="process-math">\(G(t)\text{.}\)</span> To do this we decompose <span class="process-math">\(G(t)\)</span> into a Fourier series sum of terms of different frequencies. We solve for the flow generated by each component of <span class="process-math">\(G(t)\)</span> individually. The total flow is the sum of these flow components.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-9-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="example-womersley-flow-10-1">We may do a similar analysis for any prescribed periodic pressure gradient <span class="process-math">\(G(t)\text{.}\)</span> To do this we decompose <span class="process-math">\(G(t)\)</span> into a Fourier series sum of terms of different frequencies. We solve for the flow generated by each component of <span class="process-math">\(G(t)\)</span> individually. The total flow is the sum of these flow components.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-10-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Remark 6.8.11"><a tabindex="-1" href="#example-womersley-flow-9" title="Copy heading and permalink for Remark 6.8.11" aria-label="Copy heading and permalink for Remark 6.8.11">🔗</a></div>
-</article>
-<article class="remark remark-like" id="example-womersley-flow-10"><h3 class="heading">
-<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.8.12</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
-</h3>
-<div class="para" id="example-womersley-flow-10-1">In the human arterial system the Womersley number of the fundamental harmonic is different in different arteries and it takes values up to about 20.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-10-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Remark 6.8.12"><a tabindex="-1" href="#example-womersley-flow-10" title="Copy heading and permalink for Remark 6.8.12" aria-label="Copy heading and permalink for Remark 6.8.12">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 6.8.11"><a tabindex="-1" href="#example-womersley-flow-10" title="Copy heading and permalink for Remark 6.8.11" aria-label="Copy heading and permalink for Remark 6.8.11">🔗</a></div>
 </article>
 <article class="remark remark-like" id="example-womersley-flow-11"><h3 class="heading">
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.8.12</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="example-womersley-flow-11-1">In the human arterial system the Womersley number of the fundamental harmonic is different in different arteries and it takes values up to about 20.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-11-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 6.8.12"><a tabindex="-1" href="#example-womersley-flow-11" title="Copy heading and permalink for Remark 6.8.12" aria-label="Copy heading and permalink for Remark 6.8.12">🔗</a></div>
+</article>
+<article class="remark remark-like" id="example-womersley-flow-12"><h3 class="heading">
 <span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.8.13</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3>
-<div class="para logical" id="example-womersley-flow-11-1">
+<div class="para logical" id="example-womersley-flow-12-1">
 <div class="para">For small Womersley numbers we use the Taylor series expansion of the Bessel function:</div>
-<div class="displaymath process-math" id="example-womersley-flow-11-1-1">
+<div class="displaymath process-math" id="example-womersley-flow-12-1-1">
 \begin{equation*}
 J_0(z)=1-\frac{z^2}{4}+\dots
 \end{equation*}
 </div>
 <div class="para">to find an approximation of <span class="process-math">\(u_z\text{.}\)</span>
 </div>
-<div class="displaymath process-math" id="example-womersley-flow-11-1-3">
+<div class="displaymath process-math" id="example-womersley-flow-12-1-3">
 \begin{align*}
 u_z=\frac{\im G_0}{2\omega\rho}\left(\frac{\im\alpha^2}4-\frac{\im}{4}\left(\frac{\alpha r}{a}\right)^2+\dots\right)e^{\im\omega t}+\mathrm{c.c.}
 \approx&amp;-\frac{G_0}{8\mu}\left(a^2-r^2\right)e^{\im\omega t}+\mathrm{c.c.}\\
@@ -1521,52 +1524,52 @@ u_z=\frac{\im G_0}{2\omega\rho}\left(\frac{\im\alpha^2}4-\frac{\im}{4}\left(\fra
 \end{align*}
 </div>
 <div class="para">which is a Poiseuille flow profile (multiplied by an oscillating amplitude). This flow is called <em class="emphasis">quasi-steady</em>, because this is the solution that we would obtain if we neglected the time-derivative term in the Navier–Stokes equation.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-11-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-12-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Remark 6.8.13"><a tabindex="-1" href="#example-womersley-flow-11" title="Copy heading and permalink for Remark 6.8.13" aria-label="Copy heading and permalink for Remark 6.8.13">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 6.8.13"><a tabindex="-1" href="#example-womersley-flow-12" title="Copy heading and permalink for Remark 6.8.13" aria-label="Copy heading and permalink for Remark 6.8.13">🔗</a></div>
 </article>
-<article class="remark remark-like" id="example-womersley-flow-12"><h3 class="heading">
+<article class="remark remark-like" id="example-womersley-flow-13"><h3 class="heading">
 <span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">6.8.14</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3>
-<div class="para logical" id="example-womersley-flow-12-1">
+<div class="para logical" id="example-womersley-flow-13-1">
 <div class="para">For large Womersley numbers we use the standard asymptotic expansions for the Bessel function, which is:</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-womsersley-flow.html" id="example-womersley-flow-12-1-1">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-womsersley-flow.html" id="example-womersley-flow-13-1-1">
 \begin{equation*}
 J_0(z)\approx\sqrt{\frac{2}{\pi z}}\cos\left(z-\frac{\pi}{4}\right)
 \end{equation*}
 </div>
 <div class="para">when <span class="process-math">\(|z|\gg1\text{.}\)</span> Letting <span class="process-math">\(z=x+\im y\text{,}\)</span> where <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> are real, we can expand the cosine function:</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-womsersley-flow.html" id="example-womersley-flow-12-1-6">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-womsersley-flow.html" id="example-womersley-flow-13-1-6">
 \begin{equation*}
 J_0(z)\approx\sqrt{\frac{1}{2\pi z}}\left(e^{\im x-\im\pi/4}e^{-y}+e^{-\im x+\im\pi/4}e^{y}\right)
 \approx\sqrt{\frac{1}{2\pi z}}e^{\im x-\im\pi/4}e^{-y}=\sqrt{\frac{1}{2\pi z}}e^{\im z-\im\pi/4}.
 \end{equation*}
 </div>
 <div class="para">where the second approximation is valid if <span class="process-math">\(y\ll0\)</span> (which is the case we have). Substituting into <a href="sec-exact-solutions.html#eq-womsersley-flow" class="xref" data-knowl="./knowl/xref/eq-womsersley-flow.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 6.8.15">(6.8.15)</a>, we obtain</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-womsersley-flow.html" id="example-womersley-flow-12-1-9">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-womsersley-flow.html" id="example-womersley-flow-13-1-9">
 \begin{align*}
 u_z\approx&amp;-\frac{\im G_0}{2\omega\rho}\left(1-\sqrt{\frac{a}{r}}e^{-\sqrt{\im}\alpha(1-r/a)}\right)e^{\im\omega t}+\mathrm{c.c.}\\
 =&amp;-\frac{\im G_0}{2\omega\rho}\left(1-\sqrt{\frac{a}{r}}e^{-\frac{\alpha}{\sqrt{2}}(1-\frac{r}{a})}e^{-\im\frac{\alpha}{\sqrt{2}}(1-\frac{r}{a})}\right)e^{\im\omega t}+\mathrm{c.c.}
 \end{align*}
 </div>
 <div class="para">Away from the boundaries, <span class="process-math">\(\frac{\alpha}{\sqrt{2}}(1-\frac{r}{a})\)</span> is large and so the exponential terms in the bracket in this expression are very small, and</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-womsersley-flow.html" id="example-womersley-flow-12-1-11">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-womsersley-flow.html" id="example-womersley-flow-13-1-11">
 \begin{equation*}
 u_z\approx-\frac{\im G_0}{2\omega\rho}e^{\im\omega t}+\mathrm{c.c.}
 =\frac{G_0}{\omega\rho}\sin\omega t.
 \end{equation*}
 </div>
 <div class="para">This type of flow is called <em class="emphasis">plug flow</em>, since at any fixed time the profile is uniform across the interior.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-12-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-13-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="example-womersley-flow-12-2">Near the walls of the pipe the exponential terms become important. At the walls themselves, the flow is zero, and, as we move away, the expression for the velocity shows there are rapid oscillations that decrease in magnitude as we move away from the wall.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-12-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="example-womersley-flow-13-2">Near the walls of the pipe the exponential terms become important. At the walls themselves, the flow is zero, and, as we move away, the expression for the velocity shows there are rapid oscillations that decrease in magnitude as we move away from the wall.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-13-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="example-womersley-flow-12-3">Thus we see that the flow is divided into two distinct regions. There is the core in which the dominant balance is between the pressure gradient and the inertial term (the time-derivative term), and in which the viscosity plays a minor role. Sometimes this is termed an <em class="emphasis">inviscid core</em>. The other region is the boundary layer, in which the viscosity is important. The width of the boundary layer is of the order of magnitude <span class="process-math">\(\alpha^{-1}a\)</span> (often we would just say loosely that the boundary layer has width <span class="process-math">\(\alpha^{-1}a\)</span>). Within a few <span class="process-math">\(\alpha^{-1}a\)</span>’s away from the boundary, the flow is affected by the presence of the boundary, but further away the effect is negligible.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-12-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="example-womersley-flow-13-3">Thus we see that the flow is divided into two distinct regions. There is the core in which the dominant balance is between the pressure gradient and the inertial term (the time-derivative term), and in which the viscosity plays a minor role. Sometimes this is termed an <em class="emphasis">inviscid core</em>. The other region is the boundary layer, in which the viscosity is important. The width of the boundary layer is of the order of magnitude <span class="process-math">\(\alpha^{-1}a\)</span> (often we would just say loosely that the boundary layer has width <span class="process-math">\(\alpha^{-1}a\)</span>). Within a few <span class="process-math">\(\alpha^{-1}a\)</span>’s away from the boundary, the flow is affected by the presence of the boundary, but further away the effect is negligible.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-13-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="example-womersley-flow-12-4">Another way that we could find the flow for large Womersley number is to use boundary layer analysis in the boundary, and an inviscid flow method (such as potential flow analysis) in the interior, and match the two solutions at the edge of the boundary layer. Since we have the exact solution valid for all Womersley numbers, this method of separating into the boundary layer and core regions is not necessary to find the solution. However, in many problems, no solution can be found in the general case, but a solution can be found in the particular case when one parameter is large or small. It is surprising how often such solutions are possible in real world problems, and this method often provides significant insight into the problem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-12-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="example-womersley-flow-13-4">Another way that we could find the flow for large Womersley number is to use boundary layer analysis in the boundary, and an inviscid flow method (such as potential flow analysis) in the interior, and match the two solutions at the edge of the boundary layer. Since we have the exact solution valid for all Womersley numbers, this method of separating into the boundary layer and core regions is not necessary to find the solution. However, in many problems, no solution can be found in the general case, but a solution can be found in the particular case when one parameter is large or small. It is surprising how often such solutions are possible in real world problems, and this method often provides significant insight into the problem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-womersley-flow-13-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Remark 6.8.14"><a tabindex="-1" href="#example-womersley-flow-12" title="Copy heading and permalink for Remark 6.8.14" aria-label="Copy heading and permalink for Remark 6.8.14">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Example 6.8.10: Womersley flow (non-examinable)"><a tabindex="-1" href="#example-womersley-flow" title="Copy heading and permalink for Example 6.8.10: Womersley flow (non-examinable)" aria-label="Copy heading and permalink for Example 6.8.10: Womersley flow (non-examinable)">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 6.8.14"><a tabindex="-1" href="#example-womersley-flow-13" title="Copy heading and permalink for Remark 6.8.14" aria-label="Copy heading and permalink for Remark 6.8.14">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Example 6.8.10: Womersley flow"><a tabindex="-1" href="#example-womersley-flow" title="Copy heading and permalink for Example 6.8.10: Womersley flow" aria-label="Copy heading and permalink for Example 6.8.10: Womersley flow">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Section 6.8: Examples of solutions to the Navier–Stokes equations"><a tabindex="-1" href="#sec-exact-solutions" title="Copy heading and permalink for Section 6.8: Examples of solutions to the Navier–Stokes equations" aria-label="Copy heading and permalink for Section 6.8: Examples of solutions to the Navier–Stokes equations">🔗</a></div>
 </section>
 </div>
