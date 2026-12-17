@@ -7238,7 +7238,7 @@
       <task>
         <statement>
           <p>
-            Calculate the three components of the stress vector,
+            Calculate the stress vector,
             the force per unit area that the fluid exerts,
             on the inside of the pipe.
             You may assume that the pressure equals <m>p_0</m> at <m>z=0</m>.
@@ -7246,6 +7246,10 @@
             cylindrical polar coordinates is given by <xref ref="eq-strainrate-cyl"/>,
             and that, being a Newtonian fluid, the stress tensor is given by
             <xref ref="eq-Newtonianstress-incompressible-vectorform"/>.
+          </p>
+          <p>
+            Decompose this vector into the normal and shear stress components,
+            and give the direction of each component.
           </p>
         </statement>
         <solution>
@@ -7298,7 +7302,7 @@
             <me>
               \tau_r=p=p_0+Pz,
             </me>
-            and the axial component of the shear stress vector is
+            and the axial component of the shear stress vector (part of the shear stress) is
             <md>
               <mrow>
                 \tau_z=-\mu\pd{u_z}{r}
@@ -7313,7 +7317,8 @@
                 =\frac{Pa}{2}
               </mrow>
             </md>
-            The <m>\theta</m>-component of the stress vector is zero:
+            The <m>\theta</m>-component of the stress vector (the other part of the shear stress)
+            is zero:
             <me>
               \tau_\theta=0.
             </me>
