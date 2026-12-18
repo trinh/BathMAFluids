@@ -1842,7 +1842,7 @@
         </p>
       </remark>
       <example>
-        <title>Example of a non-interial reference frame</title>
+        <title>Example of a non-inertial reference frame</title>
         <statement>
           <p>
             A box containing a fluid accelerates with linear acceleration vector <m>\ba</m>
@@ -2018,6 +2018,18 @@
     </subsection>
     <subsection xml:id="subsec-example-application">
       <title>Example of the application</title>
+      <p>
+        We can check if a given velocity field satisfies the Navier<ndash/>Stokes
+        and continuity equations by substituting it into the equations.
+        If we can find a pressure field
+        then we would say that the flow is a solution to the Navier<ndash/>Stokes
+        equations.
+      </p>
+      <p>
+        Thus the question of whether a given velocity field satisfies
+        the Navier<ndash/>Stokes equations
+        is equivalent to the question of whether we can find a pressure field.
+      </p>
       <example>
         <title>Application of Navier<ndash/>Stokes and continuity equations</title>
         <statement>
