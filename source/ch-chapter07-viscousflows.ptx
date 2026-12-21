@@ -8163,7 +8163,7 @@
       <task>
         <statement>
           <p>
-            Consider a narrow slice of the cylinder between <m>z</m> and <m>z+\de z</m>.
+            Consider a narrow slice of the device between <m>z</m> and <m>z+\de z</m>.
             Find an expression for the volumetric flux of fluid through the surfaces
             <m>z</m> and <m>z+\de z</m>.
           </p>
